@@ -220,6 +220,39 @@ static const struct LeaderDef sLeaders[] =
     { TYPE_FIGHTING, _("BRUNO"),    TRAINER_PIC_ELITE_FOUR_BRUNO_FRLG,  OBJ_EVENT_GFX_BRUNO,                 MALE,   FALSE, _("STORM BADGE"),    { SPECIES_MACHOP, SPECIES_MACHOKE, SPECIES_MACHAMP },    { SPECIES_TYROGUE, SPECIES_MANKEY, SPECIES_POLIWAG } },
     { TYPE_GHOST,    _("AGATHA"),   TRAINER_PIC_ELITE_FOUR_AGATHA_FRLG, OBJ_EVENT_GFX_AGATHA,                FEMALE, FALSE, _("FOG BADGE"),   { SPECIES_GASTLY, SPECIES_HAUNTER, SPECIES_GENGAR },     { SPECIES_MISDREAVUS } },
     { TYPE_DRAGON,   _("LANCE"),    TRAINER_PIC_ELITE_FOUR_LANCE_FRLG,  OBJ_EVENT_GFX_LANCE,                 MALE,   FALSE, _("RISING BADGE"),    { SPECIES_DRATINI, SPECIES_DRAGONAIR, SPECIES_DRAGONITE }, { SPECIES_HORSEA } },
+    // Johto.
+    { TYPE_FLYING,  _("FALKNER"),   TRAINER_PIC_LEADER_FALKNER, OBJ_EVENT_GFX_FALKNER, MALE, FALSE, _("ZEPHYR BADGE"), { SPECIES_PIDGEOTTO, SPECIES_PIDGEOT }, { SPECIES_HOOTHOOT, SPECIES_SPEAROW, SPECIES_DODUO } },
+    { TYPE_BUG,     _("BUGSY"),     TRAINER_PIC_LEADER_BUGSY, OBJ_EVENT_GFX_BUGSY, MALE, FALSE, _("HIVE BADGE"), { SPECIES_SCYTHER, SPECIES_SCIZOR }, { SPECIES_CATERPIE, SPECIES_WEEDLE, SPECIES_LEDYBA } },
+    { TYPE_NORMAL,  _("WHITNEY"),   TRAINER_PIC_LEADER_WHITNEY, OBJ_EVENT_GFX_WHITNEY, FEMALE, FALSE, _("PLAIN BADGE"), { SPECIES_MILTANK }, { SPECIES_SENTRET, SPECIES_TEDDIURSA, SPECIES_AIPOM } },
+    { TYPE_GHOST,   _("MORTY"),     TRAINER_PIC_LEADER_MORTY, OBJ_EVENT_GFX_MORTY, MALE, FALSE, _("FOG BADGE"), { SPECIES_GASTLY, SPECIES_HAUNTER, SPECIES_GENGAR }, { SPECIES_MISDREAVUS, SPECIES_DUSKULL, SPECIES_SHUPPET } },
+    { TYPE_FIGHTING, _("CHUCK"),     TRAINER_PIC_LEADER_CHUCK, OBJ_EVENT_GFX_CHUCK, MALE, FALSE, _("STORM BADGE"), { SPECIES_POLIWAG, SPECIES_POLIWHIRL, SPECIES_POLIWRATH }, { SPECIES_MANKEY, SPECIES_MACHOP, SPECIES_TYROGUE } },
+    { TYPE_STEEL,   _("JASMINE"),   TRAINER_PIC_LEADER_JASMINE, OBJ_EVENT_GFX_JASMINE, FEMALE, FALSE, _("MINERAL BADGE"), { SPECIES_ONIX, SPECIES_STEELIX }, { SPECIES_MAGNEMITE, SPECIES_SKARMORY, SPECIES_ARON } },
+    { TYPE_ICE,     _("PRYCE"),     TRAINER_PIC_LEADER_PRYCE, OBJ_EVENT_GFX_PRYCE, MALE, FALSE, _("GLACIER BADGE"), { SPECIES_PILOSWINE, SPECIES_MAMOSWINE }, { SPECIES_SEEL, SPECIES_SNORUNT, SPECIES_SPHEAL } },
+    { TYPE_DRAGON,  _("CLAIR"),     TRAINER_PIC_LEADER_CLAIR, OBJ_EVENT_GFX_CLAIR, FEMALE, FALSE, _("RISING BADGE"), { SPECIES_HORSEA, SPECIES_SEADRA, SPECIES_KINGDRA }, { SPECIES_DRATINI, SPECIES_BAGON, SPECIES_GIBLE } },
+    // Sinnoh.
+    { TYPE_ROCK,    _("ROARK"),     TRAINER_PIC_LEADER_ROARK, OBJ_EVENT_GFX_ROARK, MALE, FALSE, _("COAL BADGE"), { SPECIES_CRANIDOS, SPECIES_RAMPARDOS }, { SPECIES_GEODUDE, SPECIES_ONIX, SPECIES_NOSEPASS } },
+    { TYPE_GRASS,   _("GARDENIA"),  TRAINER_PIC_LEADER_GARDENIA, OBJ_EVENT_GFX_GARDENIA, FEMALE, FALSE, _("FOREST BADGE"), { SPECIES_ROSELIA, SPECIES_ROSERADE }, { SPECIES_CHERUBI, SPECIES_TURTWIG, SPECIES_ODDISH } },
+    { TYPE_FIGHTING, _("MAYLENE"),   TRAINER_PIC_LEADER_MAYLENE, OBJ_EVENT_GFX_MAYLENE, FEMALE, FALSE, _("COBBLE BADGE"), { SPECIES_RIOLU, SPECIES_LUCARIO }, { SPECIES_MEDITITE, SPECIES_MACHOP, SPECIES_MAKUHITA } },
+    { TYPE_WATER,   _("WAKE"),      TRAINER_PIC_LEADER_CRASHERWAKE, OBJ_EVENT_GFX_CRASHERWAKE, MALE, FALSE, _("FEN BADGE"), { SPECIES_BUIZEL, SPECIES_FLOATZEL }, { SPECIES_WOOPER, SPECIES_PSYDUCK } },
+    { TYPE_GHOST,   _("FANTINA"),   TRAINER_PIC_LEADER_FANTINA, OBJ_EVENT_GFX_FANTINA, FEMALE, FALSE, _("RELIC BADGE"), { SPECIES_MISDREAVUS, SPECIES_MISMAGIUS }, { SPECIES_DRIFLOON, SPECIES_DUSKULL, SPECIES_GASTLY } },
+    { TYPE_STEEL,   _("BYRON"),     TRAINER_PIC_LEADER_BYRON, OBJ_EVENT_GFX_BYRON, MALE, FALSE, _("MINE BADGE"), { SPECIES_SHIELDON, SPECIES_BASTIODON }, { SPECIES_BRONZOR, SPECIES_MAGNEMITE, SPECIES_ARON } },
+    { TYPE_ICE,     _("CANDICE"),   TRAINER_PIC_LEADER_CANDICE, OBJ_EVENT_GFX_CANDICE, FEMALE, FALSE, _("ICICLE BADGE"), { SPECIES_SNEASEL, SPECIES_WEAVILE }, { SPECIES_SNOVER, SPECIES_SNORUNT, SPECIES_SWINUB } },
+    { TYPE_ELECTRIC, _("VOLKNER"),   TRAINER_PIC_LEADER_VOLKNER, OBJ_EVENT_GFX_VOLKNER, MALE, FALSE, _("BEACON BADGE"), { SPECIES_LUXIO, SPECIES_LUXRAY }, { SPECIES_CHINCHOU, SPECIES_ELEKID, SPECIES_PACHIRISU } },
+    // Unova (Black and White, Black 2 and White 2).
+    { TYPE_GRASS,   _("CILAN"),     TRAINER_PIC_LEADER_CILAN, OBJ_EVENT_GFX_CILAN, MALE, FALSE, _("TRIO BADGE"), { SPECIES_PANSAGE, SPECIES_SIMISAGE }, { SPECIES_PETILIL, SPECIES_FOONGUS, SPECIES_SEWADDLE } },
+    { TYPE_FIRE,    _("CHILI"),     TRAINER_PIC_LEADER_CHILI, OBJ_EVENT_GFX_CHILI, MALE, FALSE, _("TRIO BADGE"), { SPECIES_PANSEAR, SPECIES_SIMISEAR }, { SPECIES_DARUMAKA, SPECIES_LITWICK, SPECIES_TEPIG } },
+    { TYPE_WATER,   _("CRESS"),     TRAINER_PIC_LEADER_CRESS, OBJ_EVENT_GFX_CRESS, MALE, FALSE, _("TRIO BADGE"), { SPECIES_PANPOUR, SPECIES_SIMIPOUR }, { SPECIES_OSHAWOTT, SPECIES_TYMPOLE, SPECIES_FRILLISH } },
+    { TYPE_NORMAL,  _("LENORA"),    TRAINER_PIC_LEADER_LENORA, OBJ_EVENT_GFX_LENORA, FEMALE, FALSE, _("BASIC BADGE"), { SPECIES_HERDIER, SPECIES_STOUTLAND }, { SPECIES_PATRAT, SPECIES_MINCCINO, SPECIES_AUDINO } },
+    { TYPE_NORMAL,  _("CHEREN"),    TRAINER_PIC_LEADER_CHEREN, OBJ_EVENT_GFX_CHEREN, MALE, FALSE, _("BASIC BADGE"), { SPECIES_HERDIER, SPECIES_STOUTLAND }, { SPECIES_PATRAT, SPECIES_MINCCINO, SPECIES_DEERLING } },
+    { TYPE_POISON,  _("ROXIE"),     TRAINER_PIC_LEADER_ROXIE, OBJ_EVENT_GFX_ROXIE, FEMALE, FALSE, _("TOXIC BADGE"), { SPECIES_WHIRLIPEDE, SPECIES_SCOLIPEDE }, { SPECIES_KOFFING, SPECIES_TRUBBISH, SPECIES_GRIMER } },
+    { TYPE_BUG,     _("BURGH"),     TRAINER_PIC_LEADER_BURGH, OBJ_EVENT_GFX_BURGH, MALE, FALSE, _("INSECT BADGE"), { SPECIES_SWADLOON, SPECIES_LEAVANNY }, { SPECIES_DWEBBLE, SPECIES_VENIPEDE, SPECIES_KARRABLAST } },
+    { TYPE_ELECTRIC, _("ELESA"),     TRAINER_PIC_LEADER_ELESA, OBJ_EVENT_GFX_ELESA, FEMALE, FALSE, _("BOLT BADGE"), { SPECIES_EMOLGA }, { SPECIES_BLITZLE, SPECIES_JOLTIK, SPECIES_TYNAMO } },
+    { TYPE_GROUND,  _("CLAY"),      TRAINER_PIC_LEADER_CLAY, OBJ_EVENT_GFX_CLAY, MALE, FALSE, _("QUAKE BADGE"), { SPECIES_EXCADRILL }, { SPECIES_SANDILE, SPECIES_GOLETT, SPECIES_DIGLETT } },
+    { TYPE_FLYING,  _("SKYLA"),     TRAINER_PIC_LEADER_SKYLA, OBJ_EVENT_GFX_SKYLA, FEMALE, FALSE, _("JET BADGE"), { SPECIES_SWANNA }, { SPECIES_PIDOVE, SPECIES_WOOBAT, SPECIES_RUFFLET } },
+    { TYPE_ICE,     _("BRYCEN"),    TRAINER_PIC_LEADER_BRYCEN, OBJ_EVENT_GFX_BRYCEN, MALE, FALSE, _("FREEZE BADGE"), { SPECIES_BEARTIC }, { SPECIES_VANILLITE, SPECIES_CRYOGONAL, SPECIES_SWINUB } },
+    { TYPE_DRAGON,  _("DRAYDEN"),   TRAINER_PIC_LEADER_DRAYDEN, OBJ_EVENT_GFX_DRAYDEN, MALE, FALSE, _("LEGEND BADGE"), { SPECIES_TRAPINCH, SPECIES_VIBRAVA, SPECIES_FLYGON }, { SPECIES_DRUDDIGON, SPECIES_AXEW, SPECIES_GIBLE } },
+    { TYPE_DRAGON,  _("IRIS"),      TRAINER_PIC_LEADER_IRIS, OBJ_EVENT_GFX_IRIS, FEMALE, FALSE, _("LEGEND BADGE"), { SPECIES_HAXORUS }, { SPECIES_DRUDDIGON, SPECIES_DRATINI, SPECIES_DEINO } },
+    { TYPE_WATER,   _("MARLON"),    TRAINER_PIC_LEADER_MARLON, OBJ_EVENT_GFX_MARLON, MALE, FALSE, _("WAVE BADGE"), { SPECIES_CARRACOSTA }, { SPECIES_WAILMER, SPECIES_MANTYKE, SPECIES_FRILLISH } },
 };
 
 // The CHAMPION is the wanderer (RogueGen_Cast): their look gives their
@@ -5604,6 +5637,173 @@ static void GiveLeaderAnswers(u32 size, enum Type type)
     }
 }
 
+static bool32 AceCanLearn(const struct TrainerMon *mon, u16 move);
+
+// A real attack to teach: 40 power or more, sure enough to hit (70 and up),
+// up to the level's cap, and no attack that wastes a turn or only works
+// now and then (two-turn, recharge, Focus Punch, Fake Out, Dream Eater...).
+static bool32 PlainAttack(enum Move move, u32 cap)
+{
+    u32 acc;
+    if (move == MOVE_NONE || GetMoveCategory(move) == DAMAGE_CATEGORY_STATUS || IsExplosionMove(move))
+        return FALSE;
+    if (GetMovePower(move) < 40 || GetMovePower(move) > cap)
+        return FALSE;
+    acc = GetMoveAccuracy(move);
+    if (acc != 0 && acc < 70)
+        return FALSE;
+    if (MoveHasAdditionalEffect(move, MOVE_EFFECT_RECHARGE))
+        return FALSE;
+    switch (GetMoveEffect(move))
+    {
+    case EFFECT_TWO_TURNS_ATTACK:
+    case EFFECT_SOLAR_BEAM:
+    case EFFECT_SEMI_INVULNERABLE:
+    case EFFECT_SKY_DROP:
+    case EFFECT_FUTURE_SIGHT:
+    case EFFECT_FOCUS_PUNCH:
+    case EFFECT_FIRST_TURN_ONLY:
+    case EFFECT_DREAM_EATER:
+    case EFFECT_SNORE:
+    case EFFECT_LAST_RESORT:
+    case EFFECT_SYNCHRONOISE:
+    case EFFECT_BELCH:
+    case EFFECT_SUCKER_PUNCH:
+    case EFFECT_POLTERGEIST:
+    case EFFECT_STEEL_ROLLER:
+        return FALSE;
+    default:
+        return TRUE;
+    }
+}
+
+static bool32 KnowsMove(const struct TrainerMon *mon, u16 move)
+{
+    u32 j;
+    for (j = 0; j < MAX_MON_MOVES; j++)
+        if (mon->moves[j] == move)
+            return TRUE;
+    return FALSE;
+}
+
+// The strongest plain attack the Pokemon can have that it doesn't know:
+// of one of its own types when own, else of any type but those. From its
+// level-up moves and its types' lists (Emerald's TMs and tutors).
+static u16 BestNewAttack(const struct TrainerMon *mon, bool32 own, u32 cap)
+{
+    u16 order[LEARN_ORDER_MAX], best = MOVE_NONE;
+    u32 i, t, n = LearnOrder(mon->species, mon->lvl, order);
+    for (i = 0; i < n + 2 * TYPE_ATTACKS; i++)
+    {
+        u16 move;
+        if (i < n)
+        {
+            move = order[i];
+        }
+        else
+        {
+            t = GetSpeciesType(mon->species, (i - n) / TYPE_ATTACKS);
+            if (t >= NUMBER_OF_MON_TYPES)
+                continue;
+            move = sTypeAttacks[t][(i - n) % TYPE_ATTACKS];
+            if (!AceCanLearn(mon, move))
+                continue;
+        }
+        if (!PlainAttack(move, cap) || KnowsMove(mon, move))
+            continue;
+        if (SpeciesHasType(mon->species, GetMoveType(move)) != own)
+            continue;
+        if (best == MOVE_NONE || GetMovePower(move) > GetMovePower(best))
+            best = move;
+    }
+    return best;
+}
+
+static bool32 IsAttack(enum Move move)
+{
+    return move != MOVE_NONE && GetMoveCategory(move) != DAMAGE_CATEGORY_STATUS;
+}
+
+// Where a new attack goes: a free slot, else its oldest status move while
+// it knows more than one (Pidgeot's Roost, Tailwind and Feather Dance leave
+// it one attack), else when force its weakest attack that is not of its
+// own types nor the gym's (keep).
+static u32 AttackSlot(const struct TrainerMon *mon, enum Type keep, bool32 force)
+{
+    u32 j, slot = MAX_MON_MOVES, status = 0;
+    for (j = 0; j < MAX_MON_MOVES; j++)
+    {
+        if (mon->moves[j] == MOVE_NONE)
+            return j;
+        if (!IsAttack(mon->moves[j]))
+            status++;
+    }
+    for (j = 0; j < MAX_MON_MOVES && status > 1; j++)
+        if (!IsAttack(mon->moves[j]))
+            return j;
+    for (j = 0; j < MAX_MON_MOVES && force; j++)
+    {
+        enum Move m = mon->moves[j];
+        if (!IsAttack(m) || SpeciesHasType(mon->species, GetMoveType(m)) || GetMoveType(m) == keep)
+            continue;
+        if (slot == MAX_MON_MOVES || GetMovePower(m) < GetMovePower(mon->moves[slot]))
+            slot = j;
+    }
+    if (slot == MAX_MON_MOVES && force)
+        for (j = 0; j < MAX_MON_MOVES; j++)
+            if (!IsAttack(mon->moves[j]))
+                return j;
+    return slot;
+}
+
+// Real attacks for a leader's Pokemon from level 20: at least one
+// of its own types and three attacks in all, one status move kept when it
+// has some. Pidgeot, Swanna, Roserade, Lucario, Bastiodon and Carracosta
+// at the eighth gym knew one attack or none from their last four level-up
+// moves. After the type attacks and the answers, which keep their slots.
+#define LEADER_MIN_ATTACKS 3
+
+static void GiveLeaderAttacks(u32 size, enum Type type)
+{
+    u32 i, j, count, tries;
+    for (i = 0; i < size; i++)
+    {
+        struct TrainerMon *mon = &sTrainerParty[i];
+        u32 cap = TypeAttackCap(mon->lvl);
+        bool32 own = FALSE;
+        if (mon->lvl < 20)
+            continue;
+        FillLevelMoves(mon);
+        for (j = 0; j < MAX_MON_MOVES; j++)
+            if (IsAttack(mon->moves[j]) && SpeciesHasType(mon->species, GetMoveType(mon->moves[j])))
+                own = TRUE;
+        if (!own)
+        {
+            u16 move = BestNewAttack(mon, TRUE, cap);
+            u32 slot = AttackSlot(mon, type, TRUE);
+            if (move != MOVE_NONE && slot != MAX_MON_MOVES)
+                mon->moves[slot] = move;
+        }
+        for (tries = 0; tries < MAX_MON_MOVES; tries++)
+        {
+            u16 move;
+            u32 slot;
+            for (count = 0, j = 0; j < MAX_MON_MOVES; j++)
+                if (IsAttack(mon->moves[j]))
+                    count++;
+            if (count >= LEADER_MIN_ATTACKS)
+                break;
+            move = BestNewAttack(mon, TRUE, cap);
+            if (move == MOVE_NONE)
+                move = BestNewAttack(mon, FALSE, cap);
+            slot = AttackSlot(mon, type, FALSE);
+            if (move == MOVE_NONE || slot == MAX_MON_MOVES)
+                break;
+            mon->moves[slot] = move;
+        }
+    }
+}
+
 // The Champion's ace sets in Hardcore runs, two per ace, the
 // run's seed picking one, only from what each can learn at
 // the Champion's level, 57 and up (level-up moves, Emerald's TMs and tutors;
@@ -6315,6 +6515,7 @@ const struct Trainer *Rogue_GetTrainer(u16 trainerId)
         {
             GiveLeaderTypeAttacks(size, leader->type);
             GiveLeaderAnswers(size, leader->type);
+            GiveLeaderAttacks(size, leader->type);
         }
         if (step >= 5)
             HardenBossTeam(size, FALSE, FALSE);
